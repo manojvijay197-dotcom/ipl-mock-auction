@@ -1,0 +1,122 @@
+[
+  {
+    "franchise_id": "CSK",
+    "code": "CSK",
+    "name": "Chennai Super Kings",
+    "short_name": "Super Kings",
+    "primary_color": "#F9CD05",
+    "secondary_color": "#1D3C6A",
+    "accent_color": "#FDB913",
+    "home_venue": "M. A. Chidambaram Stadium, Chennai",
+    "logo_url": "https://scores.iplt20.com/ipl/teamlogos/CSK.png?v=1",
+    "titles": "2010, 2011, 2018, 2021, 2023"
+  },
+  {
+    "franchise_id": "MI",
+    "code": "MI",
+    "name": "Mumbai Indians",
+    "short_name": "Indians",
+    "primary_color": "#004BA0",
+    "secondary_color": "#D1AB3E",
+    "accent_color": "#0078D7",
+    "home_venue": "Wankhede Stadium, Mumbai",
+    "logo_url": "https://scores.iplt20.com/ipl/teamlogos/MI.png?v=1",
+    "titles": "2013, 2015, 2017, 2019, 2020"
+  },
+  {
+    "franchise_id": "RCB",
+    "code": "RCB",
+    "name": "Royal Challengers Bengaluru",
+    "short_name": "Royal Challengers",
+    "primary_color": "#D4213D",
+    "secondary_color": "#1A1A24",
+    "accent_color": "#C9A227",
+    "home_venue": "M. Chinnaswamy Stadium, Bengaluru",
+    "logo_url": "https://scores.iplt20.com/ipl/teamlogos/RCB.png?v=1",
+    "titles": "2025, 2026"
+  },
+  {
+    "franchise_id": "KKR",
+    "code": "KKR",
+    "name": "Kolkata Knight Riders",
+    "short_name": "Knight Riders",
+    "primary_color": "#3A225D",
+    "secondary_color": "#D4AF37",
+    "accent_color": "#7B4FBF",
+    "home_venue": "Eden Gardens, Kolkata",
+    "logo_url": "https://scores.iplt20.com/ipl/teamlogos/KKR.png?v=1",
+    "titles": "2012, 2014, 2024"
+  },
+  {
+    "franchise_id": "SRH",
+    "code": "SRH",
+    "name": "Sunrisers Hyderabad",
+    "short_name": "Sunrisers",
+    "primary_color": "#F26522",
+    "secondary_color": "#1C1C1C",
+    "accent_color": "#FF822A",
+    "home_venue": "Rajiv Gandhi International Stadium, Hyderabad",
+    "logo_url": "https://scores.iplt20.com/ipl/teamlogos/SRH.png?v=1",
+    "titles": "2016"
+  },
+  {
+    "franchise_id": "DC",
+    "code": "DC",
+    "name": "Delhi Capitals",
+    "short_name": "Capitals",
+    "primary_color": "#17479E",
+    "secondary_color": "#EF1B23",
+    "accent_color": "#2563EB",
+    "home_venue": "Arun Jaitley Stadium, New Delhi",
+    "logo_url": "https://scores.iplt20.com/ipl/teamlogos/DC.png?v=1",
+    "titles": ""
+  },
+  {
+    "franchise_id": "RR",
+    "code": "RR",
+    "name": "Rajasthan Royals",
+    "short_name": "Royals",
+    "primary_color": "#EA1A85",
+    "secondary_color": "#254AA5",
+    "accent_color": "#FF4FA3",
+    "home_venue": "Sawai Mansingh Stadium, Jaipur",
+    "logo_url": "https://scores.iplt20.com/ipl/teamlogos/RR.png?v=1",
+    "titles": "2008"
+  },
+  {
+    "franchise_id": "PBKS",
+    "code": "PBKS",
+    "name": "Punjab Kings",
+    "short_name": "Kings",
+    "primary_color": "#DD1F2D",
+    "secondary_color": "#D7B56D",
+    "accent_color": "#ED1B24",
+    "home_venue": "Maharaja Yadavindra Singh Stadium, Mullanpur",
+    "logo_url": "https://scores.iplt20.com/ipl/teamlogos/PBKS.png?v=1",
+    "titles": ""
+  },
+  {
+    "franchise_id": "GT",
+    "code": "GT",
+    "name": "Gujarat Titans",
+    "short_name": "Titans",
+    "primary_color": "#1B2133",
+    "secondary_color": "#D4AF37",
+    "accent_color": "#4F83CC",
+    "home_venue": "Narendra Modi Stadium, Ahmedabad",
+    "logo_url": "https://scores.iplt20.com/ipl/teamlogos/GT.png?v=1",
+    "titles": "2022"
+  },
+  {
+    "franchise_id": "LSG",
+    "code": "LSG",
+    "name": "Lucknow Super Giants",
+    "short_name": "Super Giants",
+    "primary_color": "#0057E2",
+    "secondary_color": "#F37021",
+    "accent_color": "#00AEEF",
+    "home_venue": "BRSABV Ekana Cricket Stadium, Lucknow",
+    "logo_url": "https://scores.iplt20.com/ipl/teamlogos/LSG.png?v=1",
+    "titles": ""
+  }
+]

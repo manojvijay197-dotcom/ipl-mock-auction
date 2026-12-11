@@ -1,0 +1,38 @@
+name = "ipl-auction-arena"
+main = "worker/index.ts"
+compatibility_date = "2025-02-01"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+[vars]
+ENVIRONMENT = "production"
+
+# Configure D1 database: run `npx wrangler d1 create ipl-auction-arena-db`
+# and replace the placeholder database_id below before deploying to production.
+[[d1_databases]]
+binding = "DB"
+database_name = "ipl-auction-arena-db"
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"
+
+# Durable Object binding — one isolated DO instance per auction room code
+[[durable_objects.bindings]]
+name = "AUCTION_ROOM"
+class_name = "AuctionRoomDO"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["AuctionRoomDO"]
+
+# Optional R2 bucket for hosting player portraits, logos, and exported reports.
+# Uncomment after running `npx wrangler r2 bucket create ipl-auction-arena-media`
+# [[r2_buckets]]
+# binding = "MEDIA_BUCKET"
+# bucket_name = "ipl-auction-arena-media"
+
+[observability]
+enabled = true

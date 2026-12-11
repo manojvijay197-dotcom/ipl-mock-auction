@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    background-color: #060b19;
+    color: #f1f5f9;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: 'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+}
+
+.stadium-bg {
+  background:
+    radial-gradient(ellipse 80% 45% at 50% -10%, rgba(212, 175, 55, 0.16), transparent 65%),
+    radial-gradient(ellipse 60% 40% at 15% 20%, rgba(30, 64, 175, 0.16), transparent 60%),
+    radial-gradient(ellipse 60% 40% at 85% 20%, rgba(124, 45, 18, 0.12), transparent 60%),
+    #060b19;
+}
+
+.glass-panel {
+  background: rgba(16, 26, 51, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.gold-border-glow {
+  border: 1px solid rgba(212, 175, 55, 0.38);
+  box-shadow: 0 0 28px rgba(212, 175, 55, 0.12);
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(11, 18, 38, 0.6);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.5);
+}

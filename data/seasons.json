@@ -1,0 +1,34 @@
+[
+  {
+    "season_id": "ipl-2027",
+    "year": 2027,
+    "name": "TATA IPL 2027",
+    "is_default": 1,
+    "salary_cap_paise": 130000000000,
+    "max_squad_size": 25,
+    "min_squad_size": 18,
+    "max_overseas": 8,
+    "auction_date": "2026-12-16",
+    "auction_venue": "ITC Grand Goa, India",
+    "source_url": "https://www.iplt20.com/auction/2027",
+    "retention_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced",
+    "player_list_source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-auction-list-announced",
+    "last_verified_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "season_id": "ipl-2026",
+    "year": 2026,
+    "name": "TATA IPL 2026",
+    "is_default": 0,
+    "salary_cap_paise": 125000000000,
+    "max_squad_size": 25,
+    "min_squad_size": 18,
+    "max_overseas": 8,
+    "auction_date": "2025-12-16",
+    "auction_venue": "Etihad Arena, Abu Dhabi",
+    "source_url": "https://www.iplt20.com/auction/2026",
+    "retention_source_url": "https://www.iplt20.com/news/article/tata-ipl-2026-player-retentions-announced",
+    "player_list_source_url": "https://www.iplt20.com/news/article/tata-ipl-2026-player-retentions-announced",
+    "last_verified_at": "2026-12-11T00:00:00Z"
+  }
+]
